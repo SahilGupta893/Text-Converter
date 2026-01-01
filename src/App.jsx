@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import toast from 'react-hot-toast'
 import { Toaster } from 'react-hot-toast'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 function App() {
   const [isEncryptMode, setIsEncryptMode] = useState(true)
@@ -69,6 +70,7 @@ function App() {
   return (
     <>
     <Toaster />
+    <SpeedInsights />
     <div className='app-container'>
       {/* Animated Background */}
       <div className='animated-bg'>
